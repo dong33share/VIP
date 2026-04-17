@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trạm Bảo Hiểm — 3 cách sở hữu hợp đồng bảo hiểm đúng nghĩa</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{font-size:18px;-webkit-font-smoothing:antialiased}
+body{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;background:#fff;color:#1a1a1a}
+
+/* HERO — xanh đậm */
+.hero{background:#2e8553;padding:0}
+.hero-inner{max-width:1000px;margin:0 auto;padding:80px 48px 72px}
+@media(max-width:768px){.hero-inner{padding:56px 24px 48px}}
+
+/* PAGE BG cho phần dưới */
+.page-bg{background:#f2f1ee;padding:48px 24px 100px}
+
+/* READING CARD nổi lên */
+.reading-card{max-width:1100px;margin:0 auto;background:#fff;border-radius:4px;box-shadow:0 2px 12px rgba(0,0,0,0.08),0 0 0 1px rgba(0,0,0,0.04);overflow:hidden}
+.reading-section{padding:72px 112px;border-bottom:1px solid #efefef}
+.reading-section:last-child{border-bottom:none}
+@media(max-width:1000px){.reading-section{padding:56px 64px}}
+@media(max-width:700px){.reading-section{padding:40px 32px}}
+@media(max-width:480px){.reading-section{padding:32px 20px}}
+
+.green{color:#1D6A3E}
+.label{font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#999;margin-bottom:24px;font-weight:600}
+.hero .label{color:rgba(255,255,255,0.6);letter-spacing:0.14em}
+.hero .h-giant{color:#fff}
+.hero .muted{color:rgba(255,255,255,0.75)}
+.h-giant{font-size:clamp(34px,4.5vw,58px);font-weight:800;line-height:1.1;letter-spacing:-0.03em;color:#111;margin-bottom:24px}
+.h-large{font-size:clamp(26px,3.5vw,44px);font-weight:800;line-height:1.15;letter-spacing:-0.025em;color:#111;margin-bottom:20px}
+.h-mid{font-size:clamp(20px,2.5vw,30px);font-weight:700;line-height:1.25;color:#111;margin-bottom:14px}
+.body{font-size:clamp(16px,1.6vw,20px);line-height:1.85;color:#333;margin-bottom:18px}
+.body-sm{font-size:clamp(15px,1.4vw,18px);line-height:1.8;color:#444;margin-bottom:12px}
+.muted{color:#888}
+.spacer-sm{height:18px}
+.divider{height:1px;background:#efefef;margin:48px 0}
+
+.highlight-block{background:#E8F5EE;border-left:4px solid #1D6A3E;padding:22px 26px;border-radius:0 10px 10px 0;margin:28px 0}
+.highlight-block p{font-size:clamp(16px,1.6vw,19px);line-height:1.8;color:#1D4A2E;margin:0}
+
+.callout-dark{background:#111;border-radius:12px;padding:32px 36px;margin:32px 0}
+.callout-dark .h-mid{color:#fff;margin-bottom:12px}
+.callout-dark .body{color:#ccc;margin-bottom:0}
+.callout-dark .body strong{color:#d6ff93}
+
+.quote-block{padding:28px 0;margin:28px 0;border-top:1px solid #e0e0e0;border-bottom:1px solid #e0e0e0}
+.quote-block p{font-size:clamp(19px,2.2vw,26px);font-style:italic;color:#111;line-height:1.65;font-weight:400}
+
+.big-warning{background:#fff8e1;border:1.5px solid #e8c030;border-radius:12px;padding:26px 30px;margin:28px 0}
+.big-warning p{font-size:clamp(17px,1.8vw,22px);line-height:1.75;color:#4a3200;margin:0;font-weight:500}
+
+.stat-note{font-size:clamp(13px,1.2vw,15px);color:#888;margin-top:10px;line-height:1.6;font-style:italic}
+.stat-note a{color:#1D6A3E;text-decoration:underline}
+
+.step-list{margin:24px 0}
+.step-item{display:flex;gap:18px;align-items:flex-start;margin-bottom:28px}
+.step-num{width:38px;height:38px;border-radius:50%;background:#1D6A3E;color:#fff;font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.step-title{font-size:clamp(17px,1.8vw,21px);font-weight:700;color:#111;margin-bottom:6px;line-height:1.3}
+.step-desc{font-size:clamp(15px,1.5vw,18px);line-height:1.75;color:#555}
+
+.founder-sig{margin-top:32px;padding-top:22px;border-top:1px solid #e8e8e8}
+.sig-name{font-size:19px;font-weight:800;color:#1D6A3E}
+.sig-title{font-size:14px;color:#888;margin-top:5px}
+
+.choice-block{display:grid;grid-template-columns:1fr 1fr;margin:32px 0;border:1px solid #e0e0e0;border-radius:14px;overflow:hidden}
+.choice-left{padding:28px 32px;background:#f7f7f7;border-right:1px solid #e0e0e0}
+.choice-right{padding:28px 32px;background:#111}
+.choice-label{font-size:11px;letter-spacing:0.14em;text-transform:uppercase;margin-bottom:12px;font-weight:700}
+.choice-left .choice-label{color:#999}
+.choice-right .choice-label{color:#d6ff93}
+.choice-pct{font-size:clamp(48px,7vw,72px);font-weight:800;line-height:1;margin-bottom:10px;letter-spacing:-0.03em}
+.choice-left .choice-pct{color:#ccc}
+.choice-right .choice-pct{color:#fff}
+.choice-desc{font-size:clamp(14px,1.3vw,16px);line-height:1.65}
+.choice-left .choice-desc{color:#888}
+.choice-right .choice-desc{color:#bbb}
+.choice-you{color:#d6ff93;font-weight:700;font-size:14px;margin-top:14px}
+@media(max-width:560px){.choice-block{grid-template-columns:1fr}.choice-left{border-right:none;border-bottom:1px solid #2a2a2a}}
+
+.way-card{border:1px solid #e0e0e0;border-radius:12px;padding:28px 32px;margin-bottom:32px}
+.way-card.featured{border:2px solid #1D6A3E;background:#f8fffc}
+.way-num{font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#1D6A3E;font-weight:700;margin-bottom:12px}
+.way-title{font-size:clamp(18px,2vw,24px);font-weight:800;color:#111;margin-bottom:10px;line-height:1.25}
+.way-desc{font-size:clamp(15px,1.5vw,18px);line-height:1.8;color:#444;margin-bottom:18px}
+
+.cta-btn{display:inline-block;background:#1D6A3E;color:#fff;padding:14px 26px;border-radius:10px;font-size:clamp(14px,1.4vw,16px);font-weight:700;text-decoration:none;cursor:pointer;border:none;transition:background 0.15s}
+.cta-btn:hover{background:#155230}
+.cta-btn-outline{display:inline-block;border:2px solid #1D6A3E;color:#1D6A3E;padding:13px 24px;border-radius:10px;font-size:clamp(14px,1.4vw,16px);font-weight:700;text-decoration:none;cursor:pointer;background:transparent;transition:background 0.15s}
+.cta-btn-outline:hover{background:#E8F5EE}
+
+.qa-item{border-top:1px solid #efefef}
+.qa-q{font-size:clamp(16px,1.6vw,19px);font-weight:700;color:#111;padding:22px 0 16px;cursor:pointer;line-height:1.4;display:flex;justify-content:space-between;align-items:flex-start;gap:16px;user-select:none}
+.qa-icon{flex-shrink:0;font-size:22px;color:#1D6A3E;margin-top:1px;transition:transform 0.2s;line-height:1}
+.qa-q.open .qa-icon{transform:rotate(45deg)}
+.qa-a{font-size:clamp(15px,1.5vw,18px);line-height:1.8;color:#444;padding-bottom:22px;display:none}
+.qa-a.visible{display:block}
+
+.final-cta{background:#E8F5EE;border-radius:16px;padding:48px 40px;text-align:center;margin-top:40px}
+.final-cta .h-mid{color:#1D4A2E;margin-bottom:10px}
+.final-cta .body-sm{color:#2D6040;margin-bottom:28px}
+.btn-row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+@media(max-width:480px){.btn-row{flex-direction:column;align-items:stretch}.cta-btn,.cta-btn-outline{text-align:center}}
+
+/* MODAL */
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.55);z-index:1000;align-items:center;justify-content:center;padding:24px}
+.modal-overlay.open{display:flex}
+.modal{background:#fff;border-radius:16px;padding:40px;max-width:500px;width:100%;position:relative;max-height:90vh;overflow-y:auto}
+.modal h2{font-size:clamp(20px,2.5vw,26px);font-weight:800;color:#111;margin-bottom:8px;line-height:1.25}
+.modal p.modal-desc{font-size:16px;color:#666;margin-bottom:28px;line-height:1.6}
+.modal label{display:block;font-size:14px;font-weight:600;color:#333;margin-bottom:6px}
+.modal input,.modal textarea{width:100%;padding:12px 16px;border:1.5px solid #ddd;border-radius:8px;font-size:16px;margin-bottom:18px;font-family:inherit;outline:none;transition:border 0.15s;-webkit-appearance:none}
+.modal input:focus,.modal textarea:focus{border-color:#1D6A3E}
+.modal textarea{resize:vertical;min-height:80px}
+.modal-close{position:absolute;top:14px;right:18px;font-size:26px;cursor:pointer;color:#bbb;background:none;border:none;line-height:1;font-weight:300}
+.modal-close:hover{color:#333}
+.form-success{display:none;text-align:center;padding:24px 0}
+.form-success .icon-ok{font-size:52px;margin-bottom:14px;color:#1D6A3E}
+.form-success h3{font-size:22px;font-weight:800;color:#1D6A3E;margin-bottom:8px}
+.form-success p{font-size:16px;color:#666;line-height:1.6}
+</style>
+</head>
+<body>
+
+<div class="hero">
+<div class="hero-inner">
+  <div class="label">Trambaohiem.com</div>
+  <div class="h-giant">Chỉ có <span style="color:#d6ff93">3 cách</span> để sở hữu một hợp đồng bảo hiểm nhân thọ thực sự giúp gia đình bạn <span style="color:#d6ff93">giàu có hơn</span>.</div>
+  <div class="body muted">Không phải mua cho xong. Không phải mua vì nể tình ai đó.<br>Mà mua vì bạn đã hiểu rõ mình đang làm gì — và tại sao.</div>
+  <div class="spacer-sm"></div>
+  <div class="body muted" style="font-size:16px">↓ Đọc hết trước. Quyết định sau.</div>
+</div>
+</div>
+
+<!-- NỀN XÁM + READING CARD nổi lên -->
+<div class="page-bg">
+<div class="reading-card">
+
+  <!-- SECTION 1 -->
+  <div class="reading-section">
+    <div class="label">Phần 1 — Nền móng</div>
+    <div class="h-large">Bạn hoàn toàn có thể trở nên giàu có — và để lại điều đó cho nhiều thế hệ.</div>
+    <div class="body">Đó không phải giấc mơ. Đó là cách các gia tộc thịnh vượng trên thế giới này đã làm — và vẫn đang làm.</div>
+    <div class="body">Nhưng trước tiên, cần nói thẳng:</div>
+
+    <div class="highlight-block">
+      <p>Nếu thu nhập của bạn <strong>chưa vượt mức bình quân chung của xã hội</strong> — những điều dưới đây chưa dành cho bạn lúc này. Không phải vì bạn không xứng đáng. Mà vì nền móng chưa đủ để xây.</p>
+    </div>
+    <p class="stat-note">* Thu nhập bình quân đầu người Việt Nam năm 2024 đạt khoảng <strong>101,9 triệu đồng/năm</strong> (~8,5 triệu đồng/tháng), theo số liệu của Tổng cục Thống kê (GSO). Nội dung này dành cho những người có thu nhập vượt mức đó.</p>
+
+    <div class="divider"></div>
+
+    <div class="h-mid">Cái bẫy của người thu nhập trên trung bình</div>
+    <div class="body">Hầu hết người đạt được mức thu nhập trên bình quân xã hội đều rơi vào một trong hai bẫy:</div>
+    <div class="body"><strong>Tiêu nhiều hơn.</strong> Thu nhập tăng, lifestyle tăng theo. Vài năm sau nhìn lại — không tích lũy được gì thực sự.</div>
+    <div class="body">Hoặc — <strong>đặt cược thẳng vào đầu tư.</strong> Nhắm thẳng vào Tự Do Tài Chính, bỏ qua hoàn toàn việc bảo vệ những gì đang có.</div>
+
+    <div class="big-warning">
+      <p>Một số ít may mắn. Phần đông trả giá đắt — và trả bằng toàn bộ những gì đã mất năm, mười năm thậm chí cả đời người để tích lũy.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="h-mid">Thứ tự đúng</div>
+    <div class="body">Những gia tộc giàu bền vững không làm vậy. Họ hiểu một nguyên lý đơn giản — nhưng rất ít người chịu làm theo:</div>
+
+    <div class="step-list">
+      <div class="step-item">
+        <div class="step-num">1</div>
+        <div class="step-body">
+          <div class="step-title">Thiết kế lối sống hạnh phúc với 69% thu nhập</div>
+          <div class="step-desc">Không phải vì thiếu tiền — mà vì đó là kỷ luật có chủ đích. Không ai giàu bền vững mà không có kỷ luật này.</div>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-num">2</div>
+        <div class="step-body">
+          <div class="step-title">Bảo vệ những gì đã làm ra — trước tiên và liên tục</div>
+          <div class="step-desc">Không phải sau khi đã "đủ giàu." Ngay bây giờ. Mỗi tháng. Không ngoại lệ.</div>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-num">3</div>
+        <div class="step-body">
+          <div class="step-title">Sau đó mới dùng <mark style="background:#E8F5EE;color:#1D4A2E;padding:1px 5px;border-radius:3px">1 phần</mark> để đi đầu tư</div>
+          <div class="step-desc">Với tâm thế bình tĩnh của người đã có nền móng — không phải nỗi hoảng sợ của người đang đánh liều.</div>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-num">4</div>
+        <div class="step-body">
+          <div class="step-title">Dạy và truyền lại di sản — bằng hành động</div>
+          <div class="step-desc">Không bằng lời nói. Bằng cách sống mà con cháu nhìn thấy mỗi ngày — đó là di sản thật sự.</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="background:#111;border-radius:12px;padding:28px 32px;margin:8px 0 40px;text-align:center">
+      <div style="font-size:clamp(13px,1.2vw,14px);letter-spacing:0.12em;text-transform:uppercase;color:#d6ff93;margin-bottom:14px;font-weight:600">Nguyên lý cốt lõi</div>
+      <div style="font-size:clamp(20px,2.5vw,30px);font-weight:800;color:#fff;line-height:1.3">Phải <span style="color:#d6ff93">Vững Vàng Tài Chính</span> rồi mới nghĩ đến <span style="color:#d6ff93">Tự Do</span></div>
+      <div style="font-size:clamp(14px,1.4vw,16px);color:#888;margin-top:12px;line-height:1.6">Đây không phải lời khuyên thận trọng. Đây là thứ tự — và thứ tự quan trọng hơn tất cả.</div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div style="border:1px solid #e8e8e8;border-radius:10px;padding:28px 32px;margin:0 0 8px;background:#fafafa">
+      <div style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:#bbb;margin-bottom:16px;font-weight:500">Câu chuyện ông cha trồng cây — con cháu hái quả</div>
+      <p style="font-size:clamp(14px,1.3vw,16px);font-style:italic;color:#666;line-height:1.85;margin-bottom:12px">Hồi nhỏ, tôi không hiểu tại sao ba lại bỏ công trồng nhiều dừa xiêm đến vậy. Nhà không thiếu tiền mua dừa. Muốn uống thì ra chợ, nhanh hơn, tiện hơn. Tôi nghĩ ông đang lãng phí thời gian cho một việc không cần thiết.</p>
+      <p style="font-size:clamp(14px,1.3vw,16px);font-style:italic;color:#666;line-height:1.85;margin-bottom:12px">Rồi ba mất. Không báo trước, không kịp chuẩn bị.</p>
+      <p style="font-size:clamp(14px,1.3vw,16px);font-style:italic;color:#666;line-height:1.85;margin-bottom:12px">Một buổi chiều — tôi ngồi cùng chị em, cùng các con trong vườn. Chúng tôi uống những trái dừa xiêm mà ông đã trồng từ nhiều năm trước. Ngọt. Mát. Và tôi không uống được nhiều — vì cứ nhìn lên tàu dừa là nghĩ đến ông. Đến bàn tay ông. Đến những buổi sáng ông thức sớm tưới cây một mình.</p>
+      <p style="font-size:clamp(14px,1.3vw,16px);font-style:italic;color:#666;line-height:1.85;margin-bottom:12px">Ông không dạy tôi bằng lời. Không có bài học nào được nói ra thành câu. Ông chỉ trồng dừa — lặng lẽ, kiên nhẫn, không cần ai khen. Và rồi ông đi — để lại những cây dừa, những trái ngọt, và một thứ tôi mãi sau mới gọi được tên: <em>di sản trong im lặng.</em></p>
+      <p style="font-size:clamp(14px,1.3vw,16px);font-style:italic;color:#666;line-height:1.85;margin-bottom:20px">Phần lớn mọi người chọn mua trái dừa để uống hôm nay. Số ít hơn chọn trồng cây — không biết mình sẽ kịp hái quả hay không. Sự khác biệt giữa hai gia đình sau ba mươi năm không nằm ở tiền bạc. Nó nằm ở thứ mà những đứa con học được khi nhìn bố mẹ mình sống.</p>
+      <div style="border-top:1px solid #e8e8e8;padding-top:16px">
+        <div style="font-size:15px;font-weight:700;color:#2e8553">Đông 33</div>
+        <div style="font-size:13px;color:#aaa;margin-top:3px">Sáng lập Trạm Bảo Hiểm</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 2 -->
+  <div class="reading-section">
+    <div class="label">Phần 2 — Lựa chọn</div>
+    <div class="h-large">Bạn buộc phải chọn phía mình đứng.</div>
+    <div class="body">Thịnh vượng không dành cho đám đông. Không phải vì bất công. Mà vì cấu trúc kinh tế của loài người không được thiết kế theo cách đó.</div>
+
+    <div class="choice-block">
+      <div class="choice-left">
+        <div class="choice-label">Đám đông</div>
+        <div class="choice-pct">90%</div>
+        <div class="choice-desc">Không có bảo hiểm nhân thọ đúng nghĩa cho gia đình. Mỗi thế hệ xây lại từ đầu. Mỗi cơn bão có thể xóa sạch.</div>
+      </div>
+      <div class="choice-right">
+        <div class="choice-label">Người khác biệt</div>
+        <div class="choice-pct">10%</div>
+        <div class="choice-desc">Đang xây nền móng theo cách khác. Khoảng cách sẽ hiện ra — không phải trong vài tháng, mà trong vài thập kỷ.</div>
+        <div class="choice-you">Bạn đang ở đây — vì bạn đang đọc điều này.</div>
+      </div>
+    </div>
+
+    <div class="body">90% không phải người xấu. Họ chỉ chưa dừng lại đủ lâu để nhìn thấy họ đang đứng ở đâu.</div>
+    <div class="highlight-block">
+      <p><strong>Việc bạn đọc đến đây không phải ngẫu nhiên.</strong> Người thuộc nhóm 10% không khác đám đông ở thu nhập — họ khác ở lựa chọn. Và lựa chọn bắt đầu bằng sự hiểu biết.</p>
+    </div>
+  </div>
+
+  <!-- SECTION 3 -->
+  <div class="reading-section">
+    <div class="label">Phần 3 — 3 con đường</div>
+    <div class="h-large">Chỉ có <span class="green">3 cách</span> để sở hữu hợp đồng bảo hiểm đúng nghĩa.</div>
+    <div class="body muted">Không có cách thứ tư. Nếu bạn đang làm theo cách khác — rất có thể bạn đang sở hữu một tờ giấy, không phải một nền móng.</div>
+
+    <div class="callout-dark">
+      <div class="h-mid">Dù chọn cách nào — hãy chịu trách nhiệm.</div>
+      <div class="body">Nhiều người nói "bảo hiểm phức tạp quá." Đúng — nhưng đó không phải lý do để đứng ngoài. <strong>Học sinh lớp 1 dĩ nhiên thấy toán nhân là phức tạp.</strong> Giải pháp không phải là bỏ toán — mà là học, hoặc tìm người giỏi hơn mình để làm thay. Đừng đổ lỗi cho sự phức tạp. Hãy làm ông chủ của quyết định đó.</div>
+    </div>
+
+    <div class="way-card">
+      <div class="way-num">Cách 1</div>
+      <div class="way-title">Tự trang bị kiến thức</div>
+      <div class="way-desc">Am hiểu bảo hiểm đủ để tự đánh giá, tự lựa chọn, không bị dẫn dắt. Tham gia chương trình đào tạo về Bảo Hiểm do Bộ Tài Chính cấp phép.</div>
+      <button class="cta-btn-outline" onclick="openModal('course')">Đăng ký nhận thông tin khoá học →</button>
+    </div>
+
+    <div class="way-card featured">
+      <div class="way-num">Cách 2</div>
+      <div class="way-title">Tuyển đúng người quản lý kênh bảo hiểm của gia đình</div>
+      <div class="way-desc">Người đạt đủ tiêu chí nhân sự bạn tự đặt ra. Không phải người quen nhờ mua giúp. Không phải ai đó chốt nhanh rồi biến mất. Bạn phỏng vấn — bạn chọn.</div>
+      <button class="cta-btn" onclick="openModal('interview')">Đặt lịch phỏng vấn chuyên viên từ Trạm Bảo Hiểm →</button>
+    </div>
+
+    <div class="way-card">
+      <div class="way-num">Cách 3</div>
+      <div class="way-title">Kết hợp cả hai</div>
+      <div class="way-desc">Vừa hiểu đủ để không bị lừa — vừa có người đồng hành đúng để không đi một mình. Đây là cách chắc chắn nhất.</div>
+      <button class="cta-btn" onclick="openModal('both')">Tôi muốn cả hai →</button>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="h-mid">Câu hỏi thường gặp</div>
+
+    <div class="qa-item">
+      <div class="qa-q" onclick="toggleQA(this)"><span>Tôi đã có bảo hiểm rồi — tôi có cần đọc trang này không?</span><span class="qa-icon">+</span></div>
+      <div class="qa-a">Câu hỏi đúng không phải "tôi có bảo hiểm chưa" — mà là "hợp đồng tôi đang có có thực sự bảo vệ gia đình mình không." Rất nhiều người đang đóng phí mỗi tháng cho một hợp đồng không phù hợp với nhu cầu thật. Đọc tiếp — để biết mình đang đứng ở đâu.</div>
+    </div>
+    <div class="qa-item">
+      <div class="qa-q" onclick="toggleQA(this)"><span>Bảo hiểm thì liên quan gì đến việc gia đình tôi trở nên giàu có hơn?</span><span class="qa-icon">+</span></div>
+      <div class="qa-a">Bảo hiểm không tự tạo ra của cải. Nhưng nó là tầng bảo vệ những gì bạn đã tạo ra — để khi có bão, bạn không mất trắng và phải xây lại từ đầu. Gia tộc giàu bền vững không phải vì họ đầu tư giỏi hơn — mà vì họ không bao giờ để một sự kiện duy nhất xóa sạch nhiều thế hệ tích lũy.</div>
+    </div>
+    <div class="qa-item">
+      <div class="qa-q" onclick="toggleQA(this)"><span>Tôi không tin tưởng nhân viên bảo hiểm. Làm sao tôi biết đây khác?</span><span class="qa-icon">+</span></div>
+      <div class="qa-a">Sự mất tin tưởng đó có lý do chính đáng — và đó chính xác là lý do Trạm Bảo Hiểm được xây theo mô hình phỏng vấn tuyển dụng, không phải mô hình bán hàng. Bạn là người đặt tiêu chí. Bạn là người phỏng vấn. Người đạt yêu cầu mới làm việc với gia đình bạn.</div>
+    </div>
+    <div class="qa-item" style="border-bottom:1px solid #efefef">
+      <div class="qa-q" onclick="toggleQA(this)"><span>Tôi bận — tôi có thể quyết định sau không?</span><span class="qa-icon">+</span></div>
+      <div class="qa-a">Được. Nhưng hãy nhớ: người trụ cột trong gia đình không bao giờ mất vào "thời điểm thuận tiện." Sự bận rộn là lý do phổ biến nhất — và cũng là lý do tốn kém nhất.</div>
+    </div>
+
+    <div class="final-cta">
+      <div class="h-mid">Bạn đang ở đâu lúc này?</div>
+      <div class="body-sm">Chọn bước phù hợp với bạn — cả hai đều đúng.</div>
+      <div class="btn-row">
+        <button class="cta-btn-outline" onclick="openModal('course')">Tôi muốn học trước</button>
+        <button class="cta-btn" onclick="openModal('interview')">Tôi muốn tìm chuyên viên đúng</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+</div>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal-overlay" onclick="closeModalOutside(event)">
+  <div class="modal" id="modal-box">
+    <button class="modal-close" onclick="closeModal()">×</button>
+    <div id="modal-form-content">
+      <h2 id="modal-title">Đăng ký</h2>
+      <p class="modal-desc" id="modal-desc">Điền thông tin bên dưới, chúng tôi sẽ liên hệ bạn sớm nhất.</p>
+      <label>Họ và tên</label>
+      <input type="text" id="field-name" placeholder="Nguyễn Văn A">
+      <label>Số điện thoại</label>
+      <input type="tel" id="field-phone" placeholder="09xx xxx xxx">
+      <label>Email</label>
+      <input type="email" id="field-email" placeholder="email@gmail.com">
+      <label>Ghi chú thêm (tuỳ chọn)</label>
+      <textarea id="field-note" placeholder="Bạn muốn hỏi thêm điều gì?"></textarea>
+      <button class="cta-btn" style="width:100%;text-align:center;font-size:17px;padding:16px" onclick="submitForm()">Gửi đăng ký →</button>
+    </div>
+    <div class="form-success" id="form-success">
+      <div class="icon-ok">✓</div>
+      <h3>Đã nhận thông tin!</h3>
+      <p style="color:#555;font-size:16px;line-height:1.6;margin-bottom:24px">Đội ngũ Trạm Bảo Hiểm sẽ liên hệ bạn trong vòng <strong>24 giờ</strong>.</p>
+      <div style="background:#f6fff9;border:1.5px solid #b6e8cc;border-radius:10px;padding:20px;margin-bottom:20px;text-align:left">
+        <div style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:#2e8553;font-weight:600;margin-bottom:10px">Muốn được hỗ trợ nhanh hơn?</div>
+        <p style="font-size:14px;color:#444;margin-bottom:12px;line-height:1.6">Nhắn tin qua Messenger — copy đoạn tin nhắn dưới đây và gửi cho chúng tôi:</p>
+        <div id="messenger-msg" style="background:#fff;border:1px solid #ddd;border-radius:8px;padding:14px 16px;font-size:14px;color:#333;line-height:1.7;cursor:pointer;position:relative" onclick="copyMsg()">
+          <span id="msg-text">Xin chào Trạm Bảo Hiểm! Tôi vừa đăng ký trên trambaohiem.com. Tên tôi là [tên], số điện thoại [sđt]. Tôi muốn được tư vấn thêm.</span>
+          <div id="copy-hint" style="font-size:12px;color:#2e8553;margin-top:8px;font-weight:500">Bấm để copy tin nhắn</div>
+          <div id="copy-done" style="display:none;font-size:12px;color:#2e8553;margin-top:8px;font-weight:600">Đã copy!</div>
+        </div>
+        <a href="https://m.me/trambaohiemonline" target="_blank" style="display:block;margin-top:12px;background:#0a7cff;color:#fff;text-align:center;padding:12px;border-radius:8px;font-size:15px;font-weight:700;text-decoration:none">Mở Messenger →</a>
+      </div>
+      <button onclick="closeModal()" style="background:none;border:none;color:#aaa;font-size:14px;cursor:pointer;text-decoration:underline">Đóng</button>
+    </div>
+  </div>
+</div>
+
+<script>
+var modalType = '';
+var GAS_URL = 'https://script.google.com/macros/s/AKfycbzvQXVMhfqeGptIhOzYIsf6oa7ZxsEPWPFLEBIq29wqcoTtiAP_YFyOscaXa2_EseAH/exec';
+
+function openModal(type) {
+  modalType = type;
+  var titles = {
+    course: 'Đăng ký nhận thông tin khoá học',
+    interview: 'Đặt lịch phỏng vấn chuyên viên',
+    both: 'Đăng ký cả hai'
+  };
+  var descs = {
+    course: 'Điền thông tin bên dưới, chúng tôi sẽ gửi chi tiết khoá học đến bạn.',
+    interview: 'Điền thông tin bên dưới, chúng tôi sẽ sắp xếp lịch phỏng vấn chuyên viên phù hợp.',
+    both: 'Điền thông tin bên dưới, chúng tôi sẽ tư vấn lộ trình phù hợp nhất cho bạn.'
+  };
+  document.getElementById('modal-title').textContent = titles[type];
+  document.getElementById('modal-desc').textContent = descs[type];
+  document.getElementById('modal-form-content').style.display = 'block';
+  document.getElementById('form-success').style.display = 'none';
+  var btn = document.querySelector('#modal-form-content .cta-btn');
+  btn.textContent = 'Gửi đăng ký →';
+  btn.disabled = false;
+  ['field-name','field-phone','field-email','field-note'].forEach(function(id) {
+    document.getElementById(id).value = '';
+  });
+  document.getElementById('modal-overlay').classList.add('open');
+}
+
+function closeModal() {
+  document.getElementById('modal-overlay').classList.remove('open');
+}
+
+function closeModalOutside(e) {
+  if (e.target === document.getElementById('modal-overlay')) closeModal();
+}
+
+function showSuccess(name, phone) {
+  var typeLabels = {
+    course: 'đăng ký khoá học bảo hiểm',
+    interview: 'đặt lịch phỏng vấn chuyên viên',
+    both: 'đăng ký cả hai'
+  };
+  document.getElementById('msg-text').textContent =
+    'Xin chào Trạm Bảo Hiểm! Tôi vừa đăng ký trên trambaohiem.com. ' +
+    'Tên tôi là ' + name + ', số điện thoại ' + phone + '. ' +
+    'Tôi muốn ' + (typeLabels[modalType] || 'được tư vấn thêm') + '.';
+  document.getElementById('modal-form-content').style.display = 'none';
+  document.getElementById('form-success').style.display = 'block';
+}
+
+function submitForm() {
+  var name  = document.getElementById('field-name').value.trim();
+  var phone = document.getElementById('field-phone').value.trim();
+  var email = document.getElementById('field-email').value.trim();
+  var note  = document.getElementById('field-note').value.trim();
+
+  if (!name || !phone || !email) {
+    alert('Vui lòng điền đầy đủ họ tên, số điện thoại và email.');
+    return;
+  }
+
+  var btn = document.querySelector('#modal-form-content .cta-btn');
+  btn.textContent = 'Đang gửi...';
+  btn.disabled = true;
+
+  var payload = {
+    type: modalType,
+    name: name,
+    phone: phone,
+    email: email,
+    note: note,
+    pageUrl: window.location.href
+  };
+
+  fetch(GAS_URL, {
+    method: 'POST',
+    mode: 'no-cors',
+    body: JSON.stringify(payload)
+  })
+  .then(function() {
+    showSuccess(name, phone);
+  })
+  .catch(function() {
+    showSuccess(name, phone);
+  });
+}
+
+function copyMsg() {
+  var txt = document.getElementById('msg-text').textContent;
+  var hint = document.getElementById('copy-hint');
+  var done = document.getElementById('copy-done');
+  function onCopied() {
+    hint.style.display = 'none';
+    done.style.display = 'block';
+    setTimeout(function() {
+      hint.style.display = 'block';
+      done.style.display = 'none';
+    }, 2500);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt).then(onCopied).catch(function() {
+      var ta = document.createElement('textarea');
+      ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select(); document.execCommand('copy');
+      document.body.removeChild(ta); onCopied();
+    });
+  } else {
+    var ta = document.createElement('textarea');
+    ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select(); document.execCommand('copy');
+    document.body.removeChild(ta); onCopied();
+  }
+}
+
+function toggleQA(el) {
+  var ans = el.nextElementSibling;
+  var isOpen = el.classList.contains('open');
+  document.querySelectorAll('.qa-q.open').forEach(function(q) {
+    q.classList.remove('open');
+    q.nextElementSibling.classList.remove('visible');
+  });
+  if (!isOpen) {
+    el.classList.add('open');
+    ans.classList.add('visible');
+  }
+}
+</script>
+</body>
+</html>
